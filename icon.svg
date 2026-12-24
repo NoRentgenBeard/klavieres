@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- One real octave, C to B: 7 white keys, black keys in groups of 2 and 3 (none between E and F).
+       Klientu kartes ink colour, full-bleed; iOS rounds the corners. -->
+  <defs>
+    <clipPath id="keys"><rect width="350" height="256" rx="20"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#1F2328"/>
+  <g transform="translate(81 128)" clip-path="url(#keys)">
+    <rect width="350" height="256" fill="#F4F2EC"/>
+    <path d="M50 0v256M100 0v256M150 0v256M200 0v256M250 0v256M300 0v256" stroke="#1F2328" stroke-opacity="0.35" stroke-width="4"/>
+    <g fill="#1F2328">
+      <rect x="31" y="-8" width="32" height="164" rx="5"/>
+      <rect x="87" y="-8" width="32" height="164" rx="5"/>
+      <rect x="234" y="-8" width="32" height="164" rx="5"/>
+      <rect x="288" y="-8" width="32" height="164" rx="5"/>
+    </g>
+    <rect x="180" y="-8" width="32" height="164" rx="5" fill="#D0A23A"/>
+  </g>
+</svg>
